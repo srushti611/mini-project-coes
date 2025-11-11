@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-bg': '#0a0f18', /* Color-picked from your original reference image */
+                        'button-blue': '#4f46e5', /* Color-picked from your original reference image */
+                        'button-blue-hover': '#4338ca', /* Slightly darker for hover */
+                        'text-light': '#d1d5db', /* For paragraph text */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'], // Use Inter as the default sans-serif font
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom gradient to match the subtle background lighting */
+        .gradient-bg {
+            background-color: #0a0f18; /* Fallback */
+            background-image: radial-gradient(at 70% 0%, rgba(26,32,50,0.4) 0%, transparent 50%),
+                              radial-gradient(at 0% 100%, rgba(26,32,50,0.2) 0%, transparent 50%),
+                              linear-gradient(180deg, rgba(10,15,24,1) 0%, rgba(10,15,24,1) 100%);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen flex items-center justify-center p-4 font-sans">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 items-center gap-12 py-16 px-6 sm:px-10 lg:px-16">
+
+        <div class="text-white text-left md:order-1 order-2">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4 tracking-tighter">
+                AI INTERVIEW <br class="hidden sm:inline"> PREPARATION <br class="hidden sm:inline"> PLATFORM
+            </h1>
+            <p class="text-xl text-text-light mb-8 max-w-md">
+                Improve your interview skills with AI-powered practice
+            </p>
+            <button class="bg-button-blue hover:bg-button-blue-hover text-white font-semibold py-3 px-8 rounded-lg shadow-xl transition duration-300 text-lg">
+                Get Started
+            </button>
+        </div>
+
+        <div class="flex items-center justify-center md:order-2 order-1">
+            <img 
+                src="robot_illustration.png"  alt="AI Robot Illustration for Interview Platform" 
+                class="w-full h-auto max-w-lg"
+            >
+        </div>
+
+    </div>
+
+</body>
+</html>
