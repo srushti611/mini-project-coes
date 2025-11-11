@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Platform</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        // Custom Tailwind Configuration for specific colors and font family
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#080F25',       // Main background color (Dark Blue)
+                        'neon-blue': '#4A90E2',     // Primary accent/icon color
+                        'button-bg': '#1C376A',     // Darker blue for buttons
+                        'sub-text': '#A0AEC0',      // Light grey/blue for descriptive text
+                    },
+                    fontFamily: {
+                        // Apply Poppins as the primary sans-serif font
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg min-h-screen p-8 md:p-16 flex flex-col items-center justify-center">
+
+    <div class="max-w-7xl w-full mx-auto py-12">
+
+        <header class="mb-20 text-center">
+            <h1 class="text-white text-4xl sm:text-5xl md:text-6xl font-extrabold mb-1 uppercase leading-tight tracking-wide">
+                AI INTERVIEW <br> PREPARATION PLATFORM
+            </h1>
+        </header>
+
+        <main class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+            <section class="p-12 border-2 border-neon-blue rounded-2xl transition duration-500 hover:shadow-2xl hover:shadow-neon-blue/30 bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-start">
+                
+                <div class="mb-10">
+                    <img 
+                        src="Resume_Analysis_Icon.png" 
+                        alt="Resume Analysis Icon" 
+                        class="w-32 h-32 object-contain"
+                    >
+                </div>
+                
+                <h2 class="text-neon-blue text-3xl font-extrabold mb-3 uppercase tracking-wider">
+                    RESUME ANALYSIS
+                </h2>
+                
+                <p class="text-sub-text text-lg font-normal mb-12 flex-grow">
+                    Get detailed insights into your resume ai
+                </p>
+
+                <a href="#" class="block w-full text-center py-4 bg-button-bg text-white font-semibold rounded-lg text-lg transition duration-300 hover:bg-neon-blue hover:shadow-lg hover:shadow-neon-blue/40">
+                    Analyze Resume
+                </a>
+            </section>
+
+            <section class="p-12 border-2 border-neon-blue rounded-2xl transition duration-500 hover:shadow-2xl hover:shadow-neon-blue/30 bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-start">
+                
+                <div class="mb-10">
+                    <img 
+                        src="Interview_Simulation_Icon.png" 
+                        alt="Interview Simulation Icon" 
+                        class="w-32 h-32 object-contain"
+                    >
+                </div>
+                
+                <h2 class="text-neon-blue text-3xl font-extrabold mb-3 uppercase tracking-wider">
+                    INTERVIEW SIMULATION
+                </h2>
+                
+                <p class="text-sub-text text-lg font-normal mb-12 flex-grow">
+                    Practice interviews with real-time feedback
+                </p>
+
+                <a href="#" class="block w-full text-center py-4 bg-button-bg text-white font-semibold rounded-lg text-lg transition duration-300 hover:bg-neon-blue hover:shadow-lg hover:shadow-neon-blue/40">
+                    Start Practicing
+                </a>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
