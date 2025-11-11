@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Question</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        // Precise Custom Tailwind Configuration to match image colors
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'page-bg': '#0F172A',      // Dark background from image
+                        'card-bg': '#1E293B',       // Background for the cards
+                        'question-blue': '#7DD3FC', // Light blue for "Question" label and button border/text
+                        'main-text': '#F1F5F9',     // Slightly off-white for main text
+                        'subtle-text': '#9CA3AF',   // Grey for time and word count
+                        'border-blue': '#7DD3FC',   // Border color for cards and button
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom CSS for background texture */
+        body {
+            background-image: url('dark_circuit_bg.png'); /* Ensure this file is in the same directory */
+            background-size: cover; /* Cover the entire body */
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-color: #0F172A; /* Fallback color */
+        }
+
+        /* Custom styling for text area placeholder */
+        textarea::placeholder {
+            color: #9CA3AF; /* Match subtle-text color */
+            opacity: 1; /* Ensure placeholder is visible */
+        }
+        textarea:focus::placeholder {
+            opacity: 0.5; /* Fade placeholder on focus */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6 sm:p-8 md:p-12">
+
+    <div class="max-w-xl w-full mx-auto space-y-8">
+
+        <div class="bg-card-bg rounded-xl shadow-lg border border-transparent p-6 sm:p-8">
+            <div class="flex items-center justify-between mb-4 sm:mb-6">
+                <h2 class="text-question-blue text-lg sm:text-xl font-bold">Question</h2>
+                <div class="text-question-blue cursor-pointer transition-colors duration-200 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9.228a4.5 4.5 0 017.5 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM10.875 10.875A1.875 1.875 0 1113.12 13.12L12 12l-1.125-1.125z" />
+                    </svg>
+                </div>
+            </div>
+            
+            <p class="text-main-text text-xl sm:text-2xl font-medium mb-6 sm:mb-8 leading-relaxed">
+                Explain how horizontal scaling works in a microservices architecture.
+            </p>
+
+            <div class="flex items-center text-subtle-text text-base sm:text-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>10:00</span>
+            </div>
+        </div>
+
+        <div class="bg-card-bg rounded-xl shadow-lg border border-transparent p-6 sm:p-8">
+            <textarea 
+                class="w-full h-40 bg-transparent text-main-text text-lg placeholder-subtle-text focus:outline-none resize-none mb-4" 
+                placeholder="Type your answer here..."
+            ></textarea>
+            
+            <p class="text-subtle-text text-sm sm:text-base text-right">0 words</p>
+        </div>
+
+        <button class="w-full py-4 px-6 border-2 border-border-blue rounded-lg text-border-blue text-xl font-bold uppercase transition duration-300 hover:bg-border-blue hover:text-main-text focus:outline-none focus:ring-2 focus:ring-border-blue focus:ring-opacity-50">
+            Submit Answer
+        </button>
+
+    </div>
+
+</body>
+</html>
