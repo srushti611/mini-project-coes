@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analysis</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        // Consistent Custom Tailwind Configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#080F25',       // Main background color (Consistent)
+                        'neon-blue': '#4A90E2',     // Primary accent color (Consistent)
+                        'sub-text': '#A0AEC0',      // Secondary text color (Consistent)
+                        'input-bg': '#141E3A',      // Custom background for input boxes (Deep Blue)
+                        'input-border': '#294374',  // Custom border for input boxes
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensures the background is fully covered */
+        body {
+            background-color: #080F25;
+        }
+    </style>
+</head>
+<body class="bg-dark-bg min-h-screen p-8 md:p-16 flex justify-center">
+
+    <div class="max-w-4xl w-full mx-auto pt-10">
+
+        <header class="mb-16">
+            <h1 class="text-6xl md:text-7xl font-extrabold uppercase leading-none tracking-tight">
+                <span class="text-neon-blue">RESUME</span>
+                <br>
+                <span class="text-sub-text">ANALYSIS</span>
+            </h1>
+        </header>
+
+        <main class="w-full">
+            
+            <div class="mb-10 p-5 md:p-6 border border-input-border rounded-lg bg-input-bg transition duration-300 hover:border-neon-blue cursor-pointer flex items-center justify-center space-x-4">
+                
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-neon-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m-5.484-4A2.001 2.001 0 0115 12V6a2 2 0 012-2h-3a2 2 0 00-2-2H9a2 2 0 00-2 2h-3a2 2 0 01-2 2v6a2.001 2.001 0 01-1.516 1.916M2 10v6a2 2 0 002 2h16a2 2 0 002-2v-6a2 2 0 00-2-2H4a2 2 0 00-2 2z" />
+                </svg>
+
+                <p class="text-lg font-medium text-neon-blue">
+                    Upload your resume (.doc or .pdf)
+                </p>
+            </div>
+            
+            <h2 class="text-sub-text text-xl font-semibold uppercase mb-4 tracking-wider">
+                JOB DESCRIPTION
+            </h2>
+
+            <textarea 
+                class="w-full h-40 p-5 border border-input-border rounded-lg bg-input-bg text-white focus:outline-none focus:ring-2 focus:ring-neon-blue resize-none" 
+                placeholder="Paste the job description here..."
+            ></textarea>
+
+            <div class="mt-8">
+                <button class="w-full py-4 bg-neon-blue text-white font-extrabold rounded-lg text-xl transition duration-300 hover:bg-opacity-90 shadow-lg shadow-neon-blue/30">
+                    ANALYZE RESUME
+                </button>
+            </div>
+            
+        </main>
+    </div>
+
+</body>
+</html>
