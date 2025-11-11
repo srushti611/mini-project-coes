@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume Analysis</title>
+    <title>Select a Domain</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
     
@@ -15,11 +15,10 @@
             theme: {
                 extend: {
                     colors: {
-                        'dark-bg': '#080F25',       // Main background color (Consistent)
-                        'neon-blue': '#4A90E2',     // Primary accent color (Consistent)
-                        'sub-text': '#A0AEC0',      // Secondary text color (Consistent)
-                        'input-bg': '#141E3A',      // Custom background for input boxes (Deep Blue)
-                        'input-border': '#294374',  // Custom border for input boxes
+                        'dark-bg': '#080F25',       // Main background color
+                        'neon-blue': '#4A90E2',     // Primary accent color
+                        'sub-text': '#A0AEC0',      // Secondary text color
+                        'card-bg-darker': '#1C376A', // Darker background for hover/tip box
                     },
                     fontFamily: {
                         sans: ['Poppins', 'sans-serif'],
@@ -29,53 +28,86 @@
         }
     </script>
     <style>
-        /* Ensures the background is fully covered */
-        body {
-            background-color: #080F25;
+        /* Optional: Ensures the grid items stretch correctly */
+        .domain-card {
+            transition: all 0.3s ease-in-out;
+        }
+        .domain-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(74, 144, 226, 0.3); /* Neon blue shadow on hover */
         }
     </style>
 </head>
 <body class="bg-dark-bg min-h-screen p-8 md:p-16 flex justify-center">
 
-    <div class="max-w-4xl w-full mx-auto pt-10">
+    <div class="max-w-6xl w-full mx-auto pt-10 text-center">
 
         <header class="mb-16">
-            <h1 class="text-6xl md:text-7xl font-extrabold uppercase leading-none tracking-tight">
-                <span class="text-neon-blue">RESUME</span>
-                <br>
-                <span class="text-sub-text">ANALYSIS</span>
+            <h1 class="text-white text-4xl md:text-5xl font-extrabold">
+                Select a Domain
             </h1>
         </header>
 
-        <main class="w-full">
+        <main class="grid grid-cols-2 md:grid-cols-3 gap-8 mb-16">
             
-            <div class="mb-10 p-5 md:p-6 border border-input-border rounded-lg bg-input-bg transition duration-300 hover:border-neon-blue cursor-pointer flex items-center justify-center space-x-4">
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="ai_icon.png" alt="Artificial Intelligence Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Artificial Intelligence</p>
+            </a>
+            
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="data_science_icon.png" alt="Data Science Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Data Science</p>
+            </a>
+
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="cloud_icon.png" alt="Cloud Computing Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Cloud Computing</p>
+            </a>
+
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="cyber_security_icon.png" alt="Cyber Security Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Cyber Security</p>
+            </a>
+
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="iot_icon.png" alt="Internet of Things (IoT) Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Internet of Things (IoT)</p>
+            </a>
+            
+            <a href="#" class="domain-card p-6 md:p-8 border border-neon-blue rounded-xl bg-gradient-to-br from-dark-bg/60 to-dark-bg/30 flex flex-col items-center justify-center space-y-4">
+                <img src="mobile_app_icon.png" alt="Mobile App Development Icon" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+                <p class="text-white text-lg font-medium text-center">Mobile App Development</p>
+            </a>
+
+        </main>
+        
+        <div class="flex flex-col md:flex-row justify-between items-start gap-8 max-w-4xl mx-auto">
+            
+            <button class="w-full md:w-auto px-12 py-4 bg-neon-blue text-white font-semibold rounded-lg text-lg transition duration-300 hover:bg-opacity-90 shadow-lg shadow-neon-blue/30 whitespace-nowrap">
+                Proceed with Simulation
+            </button>
+            
+            <div class="w-full md:w-2/3 p-4 border border-neon-blue rounded-lg bg-card-bg-darker text-left flex items-start space-x-3">
                 
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-neon-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m-5.484-4A2.001 2.001 0 0115 12V6a2 2 0 012-2h-3a2 2 0 00-2-2H9a2 2 0 00-2 2h-3a2 2 0 01-2 2v6a2.001 2.001 0 01-1.516 1.916M2 10v6a2 2 0 002 2h16a2 2 0 002-2v-6a2 2 0 00-2-2H4a2 2 0 00-2 2z" />
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-neon-blue mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9.228a4.5 4.5 0 017.5 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM10.875 10.875A1.875 1.875 0 1113.12 13.12L12 12l-1.125-1.125z" />
                 </svg>
 
-                <p class="text-lg font-medium text-neon-blue">
-                    Upload your resume (.doc or .pdf)
-                </p>
+                <div>
+                    <p class="text-neon-blue font-semibold mb-1">AI Coach</p>
+                    <p class="text-sub-text text-sm">
+                        Tip: Choose the domain you're applying for—this will tailor your questions and feedback.
+                    </p>
+                </div>
             </div>
-            
-            <h2 class="text-sub-text text-xl font-semibold uppercase mb-4 tracking-wider">
-                JOB DESCRIPTION
-            </h2>
 
-            <textarea 
-                class="w-full h-40 p-5 border border-input-border rounded-lg bg-input-bg text-white focus:outline-none focus:ring-2 focus:ring-neon-blue resize-none" 
-                placeholder="Paste the job description here..."
-            ></textarea>
+        </div>
+        
+        <p class="mt-8 text-white text-sm opacity-75 underline cursor-pointer hover:opacity-100">
+            Random Domain
+        </p>
 
-            <div class="mt-8">
-                <button class="w-full py-4 bg-neon-blue text-white font-extrabold rounded-lg text-xl transition duration-300 hover:bg-opacity-90 shadow-lg shadow-neon-blue/30">
-                    ANALYZE RESUME
-                </button>
-            </div>
-            
-        </main>
     </div>
 
 </body>
